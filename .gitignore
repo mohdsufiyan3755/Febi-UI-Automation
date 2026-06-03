@@ -1,0 +1,8 @@
+/target/
+/test-output/
+/reports/
+/screenshots/
+/.idea/
+*.iml
+*.log
+src/main/resources/config/secrets.properties

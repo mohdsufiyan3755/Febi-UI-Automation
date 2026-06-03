@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Febi UI Automation Suite" parallel="false">
+    <listeners>
+        <listener class-name="com.febi.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Smoke Tests">
+        <classes>
+            <class name="com.febi.tests.login.LoginTest"/>
+            <!--<class name="com.febi.tests.logout.LogoutTest"/>
+            <class name="com.febi.tests.contactUs.ContactUsTest"/>
+            <class name="com.febi.tests.subscriptionInHomePage.SubscriptionInHomePageTest"/>
+            <class name="com.febi.tests.subscriptionInCartPage.SubscriptionInCartPageTest"/>-->
+
+        </classes>
+    </test>
+</suite>
